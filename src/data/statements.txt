@@ -1,0 +1,37 @@
+// query *
+query * where country="RS"
+query * where country=RS
+query * where state="Connecticut" or state="Rhode Island"
+query * where country="RS" or country="SI"
+query * where country=US and state=Connecticut and name="Bradley International Airport"
+
+// primarni kljuc
+query * where code="BEG"
+
+// nije indeksirano
+query * where elevation=272
+query * where latitude=44.81827305
+
+query count(*) where country="RS"
+query avg(elevation) where country="RS"
+query min(elevation) where country="RS"
+query max(elevation) where country="RS"
+query sum(elevation) where country="RS"
+
+query count(*), sum(elevation), min(elevation), max(elevation), sum(elevation) where country="RS"
+
+query min(latitude), max(latitude) where country="RS"
+query min(longitude), max(longitude) where country="RS"
+
+
+query * where country="RS"
+query * where code="BEG" or name="Batajnica"
+delete where code="BEG" or name="Batajnica"
+query * where country="RS"
+add BEG,Belgrad Nikola Tesla Airport,RS,Central Serbia,272,44.81827305,20.302369607310077
+query * where country="RS"
+add BJY,Batajnica,RS,,265,44.937272199999995,20.249824588976637
+query * where country="RS"
+
+// duplicate key test
+// add BJY,Batajnica,RS,,265,44.937272199999995,20.249824588976637

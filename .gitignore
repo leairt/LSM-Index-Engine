@@ -1,0 +1,33 @@
+
+---
+
+## `.gitignore`
+
+```gitignore
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Build directories
+bin/
+build/
+target/
+
+# OS-specific files
+.DS_Store
+Thumbs.db

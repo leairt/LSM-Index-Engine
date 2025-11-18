@@ -1,0 +1,11 @@
+ID=code STRING
+
+Dims=3
+D0=name STRING
+D1=country STRING
+D2=state STRING
+
+Facts=3
+Fact0=elevation INTEGER
+Fact1=latitude DECIMAL
+Fact2=longitude DECIMAL
